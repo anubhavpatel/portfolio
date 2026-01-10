@@ -20,6 +20,7 @@ import airflow from "../assests/airflow.png"
 import composer from "../assests/composer.png"
 import cfunction from "../assests/cfunction.png"
 import firebase from "../assests/firebase.png"
+import ACN from "../assests/ACN.png"
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 
@@ -126,7 +127,7 @@ const Skill = () => {
         </div>
         <p style={{ marginTop: "4rem" }}>Certificates - </p>
         <div className='skill-container'>
-          <div className='item item1 t1' data-aos="fade-up" data-aos-duration="1500">
+          <div className='item item1 t1 citem' data-aos="fade-up" data-aos-duration="1500">
             <a style={{ textAlign: 'center' }}
               href="https://www.credly.com/badges/e369a2fd-ba06-4b7e-889b-2433af28e4e4/public_url"
               target="_blank"
@@ -137,15 +138,70 @@ const Skill = () => {
               <p>Associate Cloud Engineer</p>
             </a>
           </div>
-          <div className='item item1 t1' data-aos="fade-up" data-aos-duration="1500">
+          <div className='item item1 t1 citem' data-aos="fade-up" data-aos-duration="1500">
             <a style={{ textAlign: 'center' }}
               href="https://www.credly.com/badges/634db1f8-58d0-4c10-9783-56692b8871a8/public_url"
               target="_blank"
               rel="noopener noreferrer"
             >
               <img src="https://images.credly.com/size/680x680/images/ec23e41a-0f32-4a98-9c00-28925621b281/blob"
-                alt="Google BigQuery" style={{ width: "4rem", height: "auto" }}></img>
+                alt="Google" style={{ width: "4rem", height: "auto" }}></img>
               <p>Generative AI Leader</p>
+            </a>
+          </div>
+          <div className='item item1 t1 citem' data-aos="fade-up" data-aos-duration="1500">
+            <a style={{ textAlign: 'center' }}
+              href="https://www.credly.com/badges/3febc660-061f-43c1-9f37-254304694083/public_url"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src="https://images.credly.com/size/680x680/images/772a2b31-1440-46a2-9c3c-96b8c05c5819/blob"
+                alt="" style={{ width: "4rem", height: "auto" }}></img>
+              <p>Reinvention with Agentic AI</p>
+            </a>
+          </div>
+          <div className='item item1 t1 citem' data-aos="fade-up" data-aos-duration="1500">
+            <a style={{ textAlign: 'center' }}
+              href="https://drive.google.com/file/d/1Nx1hucFFtM7tUyNP7STYrOHE-mylpBVC/view"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src="https://images.credly.com/size/680x680/images/677e8083-ea54-4b89-8605-84d7120408a4/blob"
+                alt="" style={{ width: "4rem", height: "auto" }}></img>
+              <p>MongoDB SI Association</p>
+            </a>
+          </div>
+          <div className='item item1 t1 citem' data-aos="fade-up" data-aos-duration="1500">
+            <a style={{ textAlign: 'center' }}
+              href="https://drive.google.com/file/d/1Ny6VJ-pb7qDde5rwe7phy15X_Fm1BoZr/view"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src={ACN}
+                alt="accenture" style={{ width: "4rem", height: "auto" }}></img>
+              <p>Accenture Graduation Program </p>
+            </a>
+          </div>
+          <div className='item item1 t1 citem' data-aos="fade-up" data-aos-duration="1500">
+            <a style={{ textAlign: 'center' }}
+              href="https://drive.google.com/file/d/117XUiW7nAQl6NwZGLQEqvJ2NVWw2InK_/view"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src={vscode}
+                alt="accenture" style={{ width: "4rem", height: "auto" }}></img>
+              <p>WEB MERN Stack</p>
+            </a>
+          </div>
+          <div className='item item1 t1 citem' data-aos="fade-up" data-aos-duration="1500">
+            <a style={{ textAlign: 'center' }}
+              href="https://drive.google.com/file/d/12p8vu7zyMyU14k_J6f4gnUxKtWjMGzt7/view"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <img src="https://developer.android.com/static/images/brand/android-head_3D.svg"
+                alt="accenture" style={{ width: "4rem", height: "auto" }}></img>
+              <p>Android App Developer</p>
             </a>
           </div>
         </div>

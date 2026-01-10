@@ -44,6 +44,9 @@
    flex-direction: column;
    justify-content: space-between;
 }
+.citem{
+    height: 12rem;
+}
 
 .item a{
   text-decoration: none;
@@ -116,6 +119,9 @@
      .item{
     width: 7rem;
     height: 8rem;
+     }
+     .citem{
+    height: 9rem;
      }
     
      .main-skill-cont p{
