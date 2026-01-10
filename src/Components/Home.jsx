@@ -18,6 +18,10 @@ const Home = () => {
      
     });
   };
+
+  const handlePrint = () => {
+    window.print();
+  };
   return (
     <>
    
@@ -25,7 +29,7 @@ const Home = () => {
     <HexBack/>
       <div className="home-container">
         <div className="home1">
-             <h1 style={{marginRight:"6rem"}}>FRONT-</h1>
+             <h1 style={{marginRight:"6rem"}}>DATA ENG. &</h1>
              <div style={{
               display:"flex", color:"white",
               fontFamily: "play, sans sarif",
@@ -33,7 +37,7 @@ const Home = () => {
             alignItems: 'center'
               }}
               >
-             <h1 style={{marginRight:"1rem"}}>END WEB</h1>
+             <h1 style={{marginRight:"1rem"}}>SOFTWARE</h1>
              <p>CREATIVE THINKING AND PROBLEM <br/>SOLVING ARE WHERE
              MY MIND WANDERS<br/> USING MY KNOWLEDGE AND PASSION FOR <br/>DESIGN AS MY MEDIUM.</p>
              </div>
@@ -63,17 +67,18 @@ const Home = () => {
       </div>
       <div className="aboutme">
          <h1>About Me</h1>
-         <p>A graduate student in the Department of Information Technology pursuing Bachelor of Technology at
-          Bundelkhand Institute of Engineering & Technology, Jhansi. My interests primarily lie in the areas of Web Development,
-           and I am seeking exciting opportunities related to the same.  I also possess a broad set of technical skills for which I am ready to address some 
-            of technology's greatest challenges and make an impact on millions, if not billions, of users. <br/> <br/>I believe that the skills that i have attained
+         <p>A graduated student in the Department of Information Technology pursuing Bachelor of Technology at
+          Bundelkhand Institute of Engineering & Technology, Jhansi. My interests primarily lie in the areas of <b>Data Engineering and Web Development</b>
+           and I am seeking exciting opportunities related to the same. Skilled in building data-driven and web-based solutions with hands-on experience in modern tools and technologies. here I enjoy working with data pipelines, databases, and building scalable web applications.<br/> <br/>I believe that the skills that i have attained
              from the dynamic environment and competitive university life define me, and I am looking forward to implementing and polishing
               them in any opportunity that i receive.</p>
         
       </div> 
+      {/* <button onClick={handlePrint}>Print</button> */}
       <Skill/>
       <Education/>
-     <Projects/>
+    
+     
     </>
   );
 };

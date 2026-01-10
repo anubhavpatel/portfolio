@@ -26,6 +26,16 @@
   margin-top: 1rem;
    grid-template-columns: 11rem 11rem 11rem 11rem;
 }
+.c-container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 11rem); /* bagal bagal */
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+
 .item{
     width:9rem;
     height: 10rem;
@@ -34,6 +44,17 @@
    flex-direction: column;
    justify-content: space-between;
 }
+
+.item a{
+  text-decoration: none;
+  color: inherit;
+  display: inline-block;
+}
+
+.item a:hover p {
+  color: #4285f4; /* Google blue */
+}
+
 .item1 {
     border-bottom: 2px solid #044F88 ;
 }
@@ -58,6 +79,9 @@
 .t4{
     border-bottom: 2px solid #0078d7;
     
+}
+.t5{
+    border-bottom: 2px solid #00a04d;  
 }
 .item p{
     margin-bottom: 10%;

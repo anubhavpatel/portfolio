@@ -1,4 +1,4 @@
-import React from 'react'
+import React,{useState} from 'react'
 import "../Style/Projects.css"
 import pro1 from "../assests/bl1.PNG"
 import pro2 from "../assests/bl2.PNG"
@@ -15,10 +15,24 @@ import 'aos/dist/aos.css';
 
 AOS.init();
 const Projects = () => {
+  const [age, setAge] = useState('');
+  const [isVisible, setIsVisible] = useState(false);
+
+  const handleShow = () => {
+    if (age === '63') {
+      setIsVisible(true);
+    } else {
+      setIsVisible(false);
+    }
+  };
   return (
     <div className='project-sec'>
-    <h1> Our Projects</h1>
-      <div class="main">
+    <h1> My Projects</h1>
+    <div>
+        <input  placeholder="enter your age" onChange={(e) => setAge(e.target.value)}></input> <button onClick={handleShow} >Show</button>
+      </div>
+      <div class="main" style={{ visibility: isVisible ? 'visible' : 'hidden' }}>
+     
   <ul class="cards" >
     <li class="cards_item">
       <div class="card" data-aos="fade-up">

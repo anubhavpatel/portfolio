@@ -19,10 +19,10 @@
 
 
 }
-.text-box h3{
+.text-box h3 , h4{
   color: rgba(255, 255, 255, 0.805);
 }
-.text-box h5{
+.text-box h4{
   margin-top: 8px;
   color: rgb(197, 55, 107);
 }
