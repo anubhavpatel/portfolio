@@ -668,8 +668,8 @@
     flex-direction: column;
   }
   .portfolio-content > .hexbackground { order: 1; }
-  .portfolio-content > .skill-main { order: 2; }
-  .portfolio-content > .aboutme { order: 3; }
+  .portfolio-content > .aboutme { order: 2; }
+  .portfolio-content > .skill-main { order: 3; }
   .portfolio-content > .timeline-main { order: 4; }
   .portfolio-content > .contact { order: 5; }
 }
@@ -698,7 +698,7 @@
   .service-chips { gap: 3px; margin-top: 5px; }
   .service-chips span { padding: 4px; font-size: 8px; }
   .service-chips img { width: 16px; height: 16px; flex-basis: 16px; }
-  .aboutme { gap: 18px; padding: 48px 24px; }
+  .aboutme { gap: 18px; padding: 32px 24px 48px; }
   .aboutme p { padding-left: 16px; font-size: 14px; line-height: 1.55; }
 }
 
@@ -772,7 +772,7 @@
   .impact-outcomes div { min-height: 44px; gap: 5px; padding: 6px; border-radius: 9px; }
   .impact-outcomes span { width: 20px; height: 20px; flex-basis: 20px; font-size: 11px; }
   .impact-outcomes strong { font-size: 8px; }
-  .aboutme { padding: 78px 20px; }
+  .aboutme { padding: 32px 20px 48px; }
   .aboutme p { padding-left: 18px; font-size: 16px; }
 }
 
