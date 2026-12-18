@@ -48,27 +48,27 @@ const Skill = () => {
         <p>Language -</p>
         <div className='skill-container'>
           <div className='item item1' data-aos="fade-up" data-aos-duration="1500">
-            <img src={c1logo}></img>
+            <img src={c1logo} alt="" />
             <p>C/C++</p>
           </div>
           <div className='item item2' data-aos="fade-up" data-aos-duration="1500">
-            <img src={html}></img>
+            <img src={html} alt="" />
             <p>HTML</p>
           </div>
           <div className='item item3' data-aos="fade-up" data-aos-duration="1500">
-            <img src={css}></img>
+            <img src={css} alt="" />
             <p>CSS</p>
           </div>
           <div className='item item4' data-aos="fade-up" data-aos-duration="1500">
-            <img src={js}></img>
+            <img src={js} alt="" />
             <p>JavaScript</p>
           </div>
           <div className='item item4' data-aos="fade-up" data-aos-duration="1500">
-            <img src={py}></img>
+            <img src={py} alt="" />
             <p>Python</p>
           </div>
           <div className='item item1' data-aos="fade-up" data-aos-duration="1500">
-            <img src={sql}></img>
+            <img src={sql} alt="" />
             <p>sql</p>
           </div>
 
@@ -76,35 +76,35 @@ const Skill = () => {
         <p style={{ marginTop: "4rem" }}>Libraries & Tools -</p>
         <div className='skill-container'>
           <div className='item item1 t1' data-aos="fade-up" data-aos-duration="1500">
-            <img src={react}></img>
+            <img src={react} alt="" />
             <p>ReactJs</p>
           </div>
           <div className='item item2 t2' data-aos="fade-up" data-aos-duration="1500">
-            <img src={redux}></img>
+            <img src={redux} alt="" />
             <p>Redux </p>
           </div>
           <div className='item item2 t5' data-aos="fade-up" data-aos-duration="1500">
-            <img src={node}></img>
+            <img src={node} alt="" />
             <p>Node Js </p>
           </div>
           <div className='item item3 t3' data-aos="fade-up" data-aos-duration="1500">
-            <img src={git}></img>
+            <img src={git} alt="" />
             <p>GIT</p>
           </div>
           <div className='item item4 t3' data-aos="fade-up" data-aos-duration="1500">
-            <img src={figma}></img>
+            <img src={figma} alt="" />
             <p>Figma</p>
           </div>
           <div className='item item4 t4' data-aos="fade-up" data-aos-duration="1500">
-            <img src={xcode}></img>
+            <img src={xcode} alt="" />
             <p>Xcode</p>
           </div>
           <div className='item item4 t5' data-aos="fade-up" data-aos-duration="1500">
-            <img src={astudio}></img>
+            <img src={astudio} alt="" />
             <p>Android Studio</p>
           </div>
           <div className='item item4 t4' data-aos="fade-up" data-aos-duration="1500">
-            <img src={vscode}></img>
+            <img src={vscode} alt="" />
             <p>Vscode</p>
           </div>
 
@@ -112,29 +112,29 @@ const Skill = () => {
         <p style={{ marginTop: "4rem" }}>Cloud, Data &amp; Platform Services -</p>
         <div className='skill-container'>
           <div className='item item1 t1' data-aos="fade-up" data-aos-duration="1500">
-            <img src={bquery}></img>
+            <img src={bquery} alt="" />
             <p>Google BigQuery</p>
           </div>
           <div className='item item2 t2' data-aos="fade-up" data-aos-duration="1500">
-            <img src={composer}></img>
+            <img src={composer} alt="" />
             <p>Composer </p>
           </div>
           <div className='item item3 t1' data-aos="fade-up" data-aos-duration="1500">
-            <img src={cfunction}></img>
+            <img src={cfunction} alt="" />
             <p>Cloud Run &amp; Functions</p>
           </div>
           <div className='item item4' data-aos="fade-up" data-aos-duration="1500">
-            <img src={firebase}></img>
+            <img src={firebase} alt="" />
             <p>Firebase</p>
           </div>
 
           <div className='item item2 t5' data-aos="fade-up" data-aos-duration="1500">
-            <img src={airflow}></img>
+            <img src={airflow} alt="" />
             <p>Apache Airflow</p>
           </div>
 
           <div className='item item4 t1' data-aos="fade-up" data-aos-duration="1500">
-            <img src={azured}></img>
+            <img src={azured} alt="" />
             <p>Azure DevOps Services</p>
           </div>
 
