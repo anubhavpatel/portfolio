@@ -48,6 +48,17 @@
 .text-box h4 { margin-top: 8px; color: var(--blue); font-size: 13px; line-height: 1.55; }
 .text-box p { margin-top: 8px; color: #777a84; font-size: 14px; line-height: 1.65; }
 .text-box p strong, .text-box h4 strong { color: #454851; }
+:root[data-theme="dark"] .text-box { background: #15161c; }
+:root[data-theme="dark"] .text-box:hover { background: #1b1c22; }
+:root[data-theme="dark"] .text-box p { color: #b8bbc4; }
+:root[data-theme="dark"] .text-box p strong,
+:root[data-theme="dark"] .text-box h4 strong { color: #e1e2e8; }
+:root[data-theme="dark"] .logo-t {
+  background: #15161c;
+  box-shadow: 0 0 0 8px #0b0c10;
+}
+:root[data-theme="dark"] .logo-t.education-university { background: linear-gradient(135deg,#315df5,#7b61ff); }
+:root[data-theme="dark"] .logo-t.education-intermediate { background: linear-gradient(135deg,#1fb47c,#12865f); }
 .arrow-t { display: none; }
 
 @media (max-width: 600px) {

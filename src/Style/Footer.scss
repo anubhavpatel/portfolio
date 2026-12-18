@@ -21,3 +21,7 @@
     &:hover { transform: translateY(-3px); background: var(--blue); box-shadow: 0 12px 28px rgba(49,93,245,.18); }
   }
 }
+
+:root[data-theme="dark"] .footer { color: #b8bbc4; }
+:root[data-theme="dark"] .footer > a button { background: #f3f4f6; color: #17181c; }
+:root[data-theme="dark"] .footer > a button:hover { background: #8ba4ff; color: #0b0c10; }

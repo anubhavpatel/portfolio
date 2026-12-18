@@ -27,7 +27,7 @@ const Education = () => {
               </div>
 
               <p>Nov 2024 - Present · Hybrid, Pune</p>
-              <h4>Associate Software Developer · Full-Time</h4>
+              <h4>GCP Data Engineer · Full-Time</h4>
               <h4>Tech Stack:<strong> GCP, BigQuery, Python, SQL, Cloud Run, Cloud Composer, Apache Airflow, Git, Azure DevOps</strong></h4>
               <p><strong>ETL/ELT Development:</strong> Developed and maintained scalable data pipelines for data ingestion, loading, transformation and processing using Python, SQL and BigQuery.<br />
                 <strong>Serverless Processing:</strong> Built and deployed Cloud Run functions to execute SQL queries and processing workloads on GCP.<br />

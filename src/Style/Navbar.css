@@ -94,6 +94,9 @@
 :root[data-theme="dark"] .main-nav { background: rgba(11,12,16,.88); }
 :root[data-theme="dark"] .theme-toggle { background: rgba(255,255,255,.06); }
 :root[data-theme="dark"] .logo { color: var(--ink); }
+:root[data-theme="dark"] .resume button { background: #f3f4f6; color: #17181c; }
+:root[data-theme="dark"] .resume button:hover { color: #fff; }
+:root[data-theme="dark"] .social-links-desktop a { color: #b8bbc4; }
 :root[data-theme="dark"] .social-links-desktop a:hover { background: #1b1c22; }
 
 @media (max-width: 760px) {
@@ -112,7 +115,7 @@
     top: 66px;
     height: 52px;
     display: grid;
-    grid-template-columns: minmax(0,1fr) auto minmax(0,1fr);
+    grid-template-columns: minmax(0,1fr) minmax(0,1fr);
     align-items: center;
     padding: 0 18px;
     border-bottom: 1px solid var(--line);
@@ -127,8 +130,9 @@
     margin: 0;
   }
   .mobile-resume {
-    grid-column: 2;
-    justify-self: center;
+    position: absolute;
+    top: -50px;
+    right: 18px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -145,13 +149,14 @@
   }
   .mobile-resume:hover { transform: translateY(-1px); background: #315df5; }
   .mobile-social-link {
-    grid-column: 3;
+    grid-column: 2;
     justify-self: end;
   }
   .mobile-header-actions .social-links-desktop { gap: 4px; margin: 0; padding: 0; }
   .mobile-header-actions .social-links-desktop a { width: 30px; height: 36px; }
   :root[data-theme="dark"] .mobile-header-actions { background: rgba(11,12,16,.94); }
   :root[data-theme="dark"] .mobile-resume { background: #f3f4f6; color: #17181c; }
+  :root[data-theme="dark"] .mobile-resume:hover { color: #fff; }
 }
 
 @media (max-width: 360px) {

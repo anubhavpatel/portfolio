@@ -22,6 +22,7 @@
 .contact-socials a:hover { color: var(--blue); }
 :root[data-theme="dark"] .contact { background: linear-gradient(135deg,#151827 0%,#0b0c10 60%,#151a12 100%); }
 :root[data-theme="dark"] .contact-links a { background: rgba(255,255,255,.04); }
+:root[data-theme="dark"] .contact-links a:hover { background: #315df5; }
 
 @media (max-width: 600px) {
   .contact { min-height: 480px; }

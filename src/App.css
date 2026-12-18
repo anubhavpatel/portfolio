@@ -14,6 +14,7 @@
 :root[data-theme="dark"] {
   --ink: #f4f5f7;
   --muted: #adafb8;
+  --blue: #8ba4ff;
   --surface: #111217;
   --line: rgba(255,255,255,.1);
   --shadow: 0 18px 50px rgba(0,0,0,.28);
@@ -57,3 +58,5 @@ button, input { font: inherit; }
   transition: .25s;
 }
 #myBtn:hover { transform: translateY(-4px); background: var(--ink); color: #fff; }
+:root[data-theme="dark"] #myBtn { background: #1b1c22; color: var(--ink); }
+:root[data-theme="dark"] #myBtn:hover { background: var(--blue); color: #0b0c10; }

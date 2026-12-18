@@ -80,6 +80,7 @@
   color: var(--ink);
   font: 800 clamp(52px, 6.1vw, 82px)/.9 "Manrope", sans-serif;
   letter-spacing: -.082em;
+  word-spacing: .12em;
   text-transform: uppercase;
 }
 .home1 h1 em {
@@ -428,7 +429,6 @@
 .service-chips span:hover img { transform: scale(1.12); }
 .insight-service { margin-top: 6px; }
 .insight-service span { border-color: rgba(52,168,83,.2); }
-:root[data-theme="dark"] .service-chips span { background: rgba(255,255,255,.92); color: #53617f; }
 :root[data-theme="dark"] .service-chips span { background: rgba(255,255,255,.06); color: #bbc8ef; }
 .impact-arrow {
   height: 1px;
