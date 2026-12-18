@@ -69,9 +69,13 @@
 :root[data-theme="dark"] .item:hover { background: var(--blue-soft); }
 :root[data-theme="dark"] .item p { color: #b8bbc4; }
 
+@media (max-width: 760px) {
+  .skill-main { padding: 10px 24px 32px; }
+  .skillstext { margin-bottom: 16px; }
+}
 @media (max-width: 900px) { .skill-container { grid-template-columns: repeat(4,1fr); } }
 @media (max-width: 600px) {
-  .skill-main { padding: 82px 20px; }
+  .skill-main { padding: 24px 20px 32px; }
   .skill-container { grid-template-columns: repeat(2,1fr); }
   .item { min-height: 122px; }
 }

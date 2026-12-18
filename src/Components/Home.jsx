@@ -7,7 +7,7 @@ import Contact from "./Contact";
 
 const Home = () => {
   return (
-    <>
+    <main className="portfolio-content">
    
      <div className="hexbackground">
       <div className="home-container">
@@ -122,7 +122,7 @@ const Home = () => {
       <Skill/>
       <Education/>
       <Contact/>
-    </>
+    </main>
   );
 };
 
