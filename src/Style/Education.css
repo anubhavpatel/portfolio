@@ -1,103 +1,59 @@
-.timeline-main .edutxt{
-  margin-left: 3rem;
-  color: white;
-  font-weight: 500;
-  font-size: 30px;
-}
-.timeline-main{
-  padding: 2rem 0rem 2rem 0rem;
-  background: linear-gradient(145deg,#1c1b1b,#0c0c0c,#000000);
-}
-.timeline{
-  position: relative;
- margin: 2rem 2rem 2rem 6rem;
- 
-}
-.container-t{
-  padding: 10px 40px;
-  position: relative;
-
-
-}
-.text-box h3 , h4{
-  color: rgba(255, 255, 255, 0.805);
-}
-.text-box h4{
-  margin-top: 8px;
-  color: rgb(197, 55, 107);
-}
-.text-box p{
-  font-size: 15px;
-  color: rgb(126, 126, 126);
-}
-.text-box{
-  padding: 20px 30px;
-  background-color: rgb(54, 54, 54);
-  position: relative;
-  width: 60%;
-  font-size: 15px;
-}
- .logo-t{
- position: absolute;
- top: 0;
- left: -20px;
- z-index: 1;
- width: 3rem;
- height: 3rem;
- border-radius: 50%;
- border: 7px solid rgb(255, 255, 255);
- background-color: #43BDB3;
- display: flex;
- justify-content: center;
- align-items: center;
-}
-.second{
-  background-color: #2D96F3;
-}
-.third{
-  background-color: #ECD91F;
-}
-.timeline::after{
-  content: '';
+.timeline-main { max-width: 1160px; margin: 0 auto; padding: 110px 40px; }
+.timeline-main + .timeline-main { border-top: 1px solid var(--line); }
+.edutxt { margin-bottom: 40px; color: var(--blue); font: 800 13px "DM Sans"; text-transform: uppercase; letter-spacing: .16em; }
+.timeline { position: relative; margin-left: 23px; display: grid; gap: 16px; }
+.timeline::after { content: ""; position: absolute; left: 15px; top: 28px; bottom: 28px; width: 1px; background: var(--line); }
+.container-t { position: relative; padding-left: 50px; }
+.logo-t {
   position: absolute;
-  width: 7px;
-  height: 100%;
-  background: rgb(255, 255, 255);
-  top: 0;
+  z-index: 2;
+  left: 0;
+  top: 21px;
+  width: 32px;
+  height: 32px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(49,93,245,.32);
+  border-radius: 50%;
+  background: #fff;
+  color: var(--blue) !important;
+  box-shadow: 0 0 0 8px #fff;
+  overflow: hidden;
 }
-.arrow-t{
-  height: 0;
-  width: 0;
-  position: absolute;
-  top: 0.1rem;
-  z-index: 1;
-  border-top: 10px solid transparent;
-  border-bottom: 10px solid transparent;
-  border-right: 10px solid rgb(255, 255, 255);
-  left : -10px;
+.timeline-logo-image { width: 21px; height: 21px; display: block; object-fit: contain; }
+.logo-t.logo-accenture { border-color: rgba(161,0,255,.28); }
+.logo-t.logo-accenture .timeline-logo-image { width: 19px; height: 20px; }
+.logo-t.logo-shaurya { border-color: rgba(0,83,151,.28); }
+.logo-t.logo-shaurya .timeline-logo-image { width: 24px; height: 18px; }
+.logo-t.education-university,
+.logo-t.education-intermediate {
+  border-color: transparent;
+  color: #fff !important;
 }
-@media (max-width: 1060px) {
-     .text-box{
-      width: 70%;
-     }
+.logo-t.education-university { background: linear-gradient(135deg,#315df5,#7b61ff); }
+.logo-t.education-intermediate { background: linear-gradient(135deg,#1fb47c,#12865f); }
+.logo-t.education-university svg,
+.logo-t.education-intermediate svg { width: 16px; height: 16px; color: #fff; }
+.logo-t.third { width: 12px; height: 12px; left: 10px; top: 31px; border: 0; border-radius: 50%; background: var(--lime); }
+.text-box {
+  max-width: 920px;
+  padding: 26px 28px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fafafd;
+  transition: .35s;
 }
-@media (max-width: 730px) {
-  .text-box{
-   width: 100%;
-  }
-}
-@media (max-width: 500px) {
- .text-box h3{
-  font-size: 15px;
- }
-.text-box h5{
-  font-size: 10px;
-}
-.timeline{
-  margin: 2rem 0rem 2rem 2rem ;
-}
-.timeline-main .edutxt{
-  font-size: 25px;
-  margin-left: 1rem;
-}
+.text-box:hover { transform: translateX(6px); border-color: rgba(49,93,245,.22); background: #fff; box-shadow: var(--shadow); }
+.text-box h3 { color: var(--ink); font: 750 19px "Manrope"; letter-spacing: -.02em; }
+.text-box h4 { margin-top: 8px; color: var(--blue); font-size: 13px; line-height: 1.55; }
+.text-box p { margin-top: 8px; color: #777a84; font-size: 14px; line-height: 1.65; }
+.text-box p strong, .text-box h4 strong { color: #454851; }
+.arrow-t { display: none; }
+
+@media (max-width: 600px) {
+  .timeline-main { padding: 82px 20px; }
+  .timeline { margin-left: 2px; }
+  .container-t { padding-left: 44px; }
+  .text-box { padding: 22px 18px; }
+  .text-box h3 { font-size: 17px; }
 }

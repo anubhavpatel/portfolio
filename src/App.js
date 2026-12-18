@@ -2,14 +2,10 @@
 import './App.css';
 import React, {useState} from 'react';
 import Footer from './Components/Footer';
-import Header from './Components/Header';
 import Home from './Components/Home';
-import { BrowserRouter, Route, Router, Routes, } from 'react-router-dom';
+import { BrowserRouter, Route, Routes, } from 'react-router-dom';
 import Navbar from './Components/Navbar';
-import Contact from './Components/Contact';
 import {IoIosArrowUp} from "react-icons/io";
-import Projects from './Components/Projects';
-import Education from './Components/Education';
 
 function App() {
   
@@ -50,9 +46,6 @@ function App() {
   
     <Routes>
       <Route path="/" element={<Home/>}/>
-    
-      <Route path="/project" element={<Projects/>}/>
-      <Route path="/contact" element={<Contact/>}/>
      <Route path="*" element={<Home/>} />
      </Routes>
    

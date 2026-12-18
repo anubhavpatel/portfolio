@@ -1,54 +1,65 @@
-import React, { useState } from 'react'
-import {FaFacebook,FaInstagram,FaYoutube} from "react-icons/fa"
-import {CgMenu} from "react-icons/cg"
-import {Link, NavLink} from "react-router-dom"
-import {RxCross2} from "react-icons/rx"
-import {AiFillGithub, AiFillLinkedin} from "react-icons/ai"
+import React, { useEffect, useState } from 'react'
+import { FaInstagram } from "react-icons/fa"
+import { AiFillGithub, AiFillLinkedin } from "react-icons/ai"
+import {Link} from "react-router-dom"
 
 import "../Style/Navbar.css"
 const Navbar = () => {
-  
-  const [showMenu, setShowMenu]=useState(false)
-  const close=()=>{
-     setShowMenu=false;
-  }
+  const [theme, setTheme]=useState(() => localStorage.getItem("theme") || "light")
+
+  useEffect(() => {
+    document.documentElement.setAttribute("data-theme", theme)
+    localStorage.setItem("theme", theme)
+  }, [theme])
+
   return (
     <>
    <nav className='main-nav'>
      <div className='logo'>
-       <Link to={"/home"} className="logo"> <h1>Anubhav</h1></Link>
+       <Link to={"/"} className="logo"> <h1>Anubhav</h1></Link>
      </div>
-     
-     <div className={showMenu? "menu-mobile" : "menu"}>
-
-     <Link to={"/"} className="homelink" onClick={close}>Home</Link>
-     <Link to={"/project"} onClick={close} className="homelink" >Projects</Link>
-     <Link to={"/contact"} className="homelink" onClick={close}>Contact</Link>
-     <a href='resume_anubhav.pdf' download='resume_anubhav.pdf' className='resume'><button class="button" > Resume</button></a>
-   
-    
-      
+     <div className='resume'>
+       <a href='/Anubhav_Resume_GCP_12dec.pdf' download='Anubhav_Resume_GCP_12dec.pdf'>
+         <button className="button" type="button">Resume</button>
+       </a>
      </div>
-    
-     <div className='social-link'>
-        <ul className='social-links-desktop'>
-        <li>
-    <a href='https://github.com/anubhavpatel'  target="_blank"><AiFillGithub className='github'/></a>
-            </li>
-            <li>
-    <a href='https://www.linkedin.com/in/anubhavpatel063/' target='_blank'><AiFillLinkedin className='linkedin'/></a>
-            </li>
-            <li>
-    <a href='https://www.instagram.com/anubhav._patel/' target='_blank'><FaInstagram className='instagram'/></a>
-            </li>
-            
-        </ul>
-        
+     <div className="header-right">
+       <div className='social-link'>
+         <ul className='social-links-desktop'>
+           <li><a href='https://github.com/anubhavpatel' target="_blank" rel="noreferrer" aria-label="GitHub"><AiFillGithub /></a></li>
+           <li><a href='https://www.linkedin.com/in/anubhavpatel063/' target='_blank' rel="noreferrer" aria-label="LinkedIn"><AiFillLinkedin /></a></li>
+           <li><a href='https://www.instagram.com/anubhav._patel/' target='_blank' rel="noreferrer" aria-label="Instagram"><FaInstagram /></a></li>
+         </ul>
+       </div>
+       <button
+         type="button"
+         className="theme-toggle"
+         aria-label={`Switch to ${theme === "light" ? "dark" : "light"} theme`}
+         onClick={() => setTheme(theme === "light" ? "dark" : "light")}
+       >
+         <span className="theme-toggle-icon">{theme === "light" ? "☾" : "☀"}</span>
+       </button>
      </div>
-     <div className='menu-icon'>
-          <a href='#' className='menu-btn' onClick={()=>setShowMenu(!showMenu)}>{showMenu?<RxCross2/> : <CgMenu/>}</a>
-          
-        </div> 
+     <div className="mobile-header-actions">
+       <button
+         type="button"
+         className="theme-toggle mobile-theme-toggle"
+         aria-label={`Switch to ${theme === "light" ? "dark" : "light"} theme`}
+         onClick={() => setTheme(theme === "light" ? "dark" : "light")}
+       >
+         <span className="theme-toggle-icon">{theme === "light" ? "☾" : "☀"}</span>
+       </button>
+       <a className="mobile-resume" href='/Anubhav_Resume_GCP_12dec.pdf' download='Anubhav_Resume_GCP_12dec.pdf'>
+         Resume
+       </a>
+       <div className="social-link mobile-social-link">
+         <ul className="social-links-desktop">
+           <li><a href='https://github.com/anubhavpatel' target="_blank" rel="noreferrer" aria-label="GitHub"><AiFillGithub /></a></li>
+           <li><a href='https://www.linkedin.com/in/anubhavpatel063/' target='_blank' rel="noreferrer" aria-label="LinkedIn"><AiFillLinkedin /></a></li>
+           <li><a href='https://www.instagram.com/anubhav._patel/' target='_blank' rel="noreferrer" aria-label="Instagram"><FaInstagram /></a></li>
+         </ul>
+       </div>
+     </div>
    </nav>
 
 </>

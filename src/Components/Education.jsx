@@ -1,8 +1,7 @@
 import React from 'react'
 import '../Style/Education.css'
-import { FaUserGraduate } from "react-icons/fa"
-import { RiCodeSSlashFill } from "react-icons/ri"
-import { FaLaptopCode } from "react-icons/fa";
+import { FaSchool, FaUserGraduate } from "react-icons/fa"
+import accentureLogo from "../assests/ACN.png"
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 import { BsLink45Deg } from "react-icons/bs"
@@ -17,48 +16,45 @@ const Education = () => {
 
           <div className='container-t'>
 
-            <div className='logo-t second' data-aos="zoom-in"><FaLaptopCode style={{ color: "white" }} /></div>
+            <div className='logo-t logo-accenture' data-aos="zoom-in">
+              <img className="timeline-logo-image" src={accentureLogo} alt="Accenture logo" />
+            </div>
             <div className='text-box' data-aos="fade-up" data-aos-duration="1500">
 
               <span className='arrow-t'></span>
               <div style={{ display: "flex", alignItems: "center", gap: "5px" }}> <h3> Accenture </h3>
-                <a href='https://www.accenture.com/in-en' target='_blank' className=''><BsLink45Deg size={25} color='#7e7e82' /></a>
+                <a href='https://www.accenture.com/in-en' target='_blank' rel='noreferrer' className=''><BsLink45Deg size={25} color='#7e7e82' /></a>
               </div>
 
-              <p>Nov 24 - Present</p>
-              <h4>Associate Software Developer</h4>
-              <h4>Tech Stack:<strong> SQL, Python, ETL, Google Cloud Plaeform, Google BigQuery, Apache Airflow, Azure DevOps Service</strong></h4>
-              <p><strong>ETL Pipelines:</strong> Built and maintained ETL pipelines using Python and SQL to load and
-                transform data into Google BigQuery.<br />
-                <strong>BigQuery Operations:</strong> Performed daily data loading, table creation, schema updates, and
-                CRUD operations on BigQuery tables.<br />
-                <strong>Cloud Functions:</strong> Developed and deployed serverless data processing functions using Cloud
-                Run on GCP to execute SQL queries.<br />
-                <strong>Workflow Automation:</strong> Automated data refresh and scheduling using Apache Airflow DAGs.
+              <p>Nov 2024 - Present · Hybrid, Pune</p>
+              <h4>Associate Software Developer · Full-Time</h4>
+              <h4>Tech Stack:<strong> GCP, BigQuery, Python, SQL, Cloud Run, Cloud Composer, Apache Airflow, Git, Azure DevOps</strong></h4>
+              <p><strong>ETL/ELT Development:</strong> Developed and maintained scalable data pipelines for data ingestion, loading, transformation and processing using Python, SQL and BigQuery.<br />
+                <strong>Serverless Processing:</strong> Built and deployed Cloud Run functions to execute SQL queries and processing workloads on GCP.<br />
+                <strong>BigQuery & Optimization:</strong> Managed table creation, schema updates, CRUD operations, complex joins, CTEs, window functions, partitioning, clustering, query and cost optimization.<br />
+                <strong>Orchestration & Cloud:</strong> Automated scheduling and dependency management with Cloud Composer and Apache Airflow DAGs. Worked with IAM, service accounts, Secret Manager, secure access and CI/CD deployments.<br />
+                <strong>Collaboration:</strong> Delivered operational support, issue escalation, stakeholder tracking and problem-solving for critical deployments.
               </p>
             </div>
           </div>
           <div className='container-t'>
 
-            <div className='logo-t second' data-aos="zoom-in"><RiCodeSSlashFill style={{ color: "white" }} /></div>
+            <div className='logo-t logo-shaurya' data-aos="zoom-in">
+              <img className="timeline-logo-image shaurya-mark" src="/shaurya-mark.png" alt="Shaurya Software logo" />
+            </div>
             <div className='text-box' data-aos="fade-up" data-aos-duration="1500">
 
               <span className='arrow-t'></span>
               <div style={{ display: "flex", alignItems: "center", gap: "5px" }}> <h3> Shaurya Software Pvt. Ltd. </h3>
-                <a href='https://www.shauryasoft.com/' target='_blank' className=''><BsLink45Deg size={25} color='#7e7e82' /></a>
+                <a href='https://www.shauryasoft.com/' target='_blank' rel='noreferrer' className=''><BsLink45Deg size={25} color='#7e7e82' /></a>
               </div>
 
-              <p>Feb 24 - Nov 24</p>
-              <h4>Software Developer</h4>
-              <h4>Tech Stack:<strong> HTML, CSS, JavaScript, SQL, VB.Net, ReactJs, React Native, Firebase</strong></h4>
-              <p><strong>Website Operations:</strong> Actively involved in website maintenance activities, including
-                troubleshooting issues, updating content, and optimizing performance to enhance the overall
-                user experience.<br />
-                <strong>Database Management:</strong> Managed and optimized databases related to the company website,
-                ensuring efficient data storage, retrieval, and security measures.<br />
-                <strong>App Management:</strong> Played an active role in the continuous maintenance of React Native-based Android
-                and Ios applications, encompassing bug troubleshooting, content updates, and added new features, aimed at enhancing
-                the overall user experience.
+              <p>Feb 2024 - Nov 2024 · On-Site, Delhi</p>
+              <h4>Software Developer · Full-Time</h4>
+              <h4>Tech Stack:<strong> HTML, CSS, JavaScript, SQL, VB.NET, React.js, React Native, Firebase, Microsoft SQL Server</strong></h4>
+              <p><strong>Application Development:</strong> Maintained web and mobile applications, resolved technical issues, implemented bug fixes and improved application performance.<br />
+                <strong>App Management:</strong> Maintained React Native Android and iOS applications through bug fixes, content updates and new feature enhancements.<br />
+                <strong>Database Operations:</strong> Managed application databases, wrote and optimized SQL queries, and troubleshot data retrieval workflows to support reliable backend functionality.
 
               </p>
             </div>
@@ -77,7 +73,7 @@ const Education = () => {
         <div className='timeline'>
 
           <div className='container-t'>
-            <div className='logo-t' data-aos="zoom-in"><FaUserGraduate style={{ color: "white" }} /></div>
+            <div className='logo-t education-university' data-aos="zoom-in"><FaUserGraduate aria-hidden="true" /></div>
             <div className='text-box' data-aos="fade-up" data-aos-duration="1500">
               <span className='arrow-t'></span>
               <h3>Bundelkhand Institute of Engineering & Technology, Jhansi </h3>
@@ -89,7 +85,7 @@ const Education = () => {
           </div>
           <div className='container-t'>
 
-            <div className='logo-t second' data-aos="zoom-in"><RiCodeSSlashFill style={{ color: "white" }} /></div>
+            <div className='logo-t education-intermediate' data-aos="zoom-in"><FaSchool aria-hidden="true" /></div>
             <div className='text-box' data-aos="fade-up" data-aos-duration="1500">
 
               <span className='arrow-t'></span>

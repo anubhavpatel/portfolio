@@ -1,4 +1,5 @@
 import React from 'react'
+import { FaCodeBranch, FaDatabase, FaExchangeAlt, FaKey, FaProjectDiagram, FaShieldAlt } from "react-icons/fa"
 import "../Style/Skill.css"
 import c1logo from "../assests/clogo.png"
 import html from "../assests/html.png"
@@ -20,11 +21,25 @@ import airflow from "../assests/airflow.png"
 import composer from "../assests/composer.png"
 import cfunction from "../assests/cfunction.png"
 import firebase from "../assests/firebase.png"
-import ACN from "../assests/ACN.png"
 import AOS from 'aos';
 import 'aos/dist/aos.css';
 
 AOS.init();
+
+const additionalTools = [
+  { name: "Cloud Storage", icon: <img src="/gcp-icons/cloud-storage.svg" alt="" /> },
+  { name: "Pub/Sub", icon: <img src="/gcp-icons/pubsub.svg" alt="" /> },
+  { name: "Dataflow", icon: <img src="/gcp-icons/dataflow.svg" alt="" /> },
+  { name: "Dataform", icon: <FaDatabase aria-hidden="true" /> },
+  { name: "Cloud Data Fusion", icon: <FaProjectDiagram aria-hidden="true" /> },
+  { name: "IAM", icon: <FaShieldAlt aria-hidden="true" /> },
+  { name: "Secret Manager", icon: <FaKey aria-hidden="true" /> },
+  { name: "Looker", icon: <img src="/gcp-icons/looker.svg" alt="" /> },
+  { name: "Vertex AI", icon: <img src="/gcp-icons/vertex-ai.svg" alt="" /> },
+  { name: "ETL / ELT", icon: <FaExchangeAlt aria-hidden="true" /> },
+  { name: "CI/CD", icon: <FaCodeBranch aria-hidden="true" /> },
+]
+
 const Skill = () => {
   return (
     <div className='skill-main'>
@@ -94,7 +109,7 @@ const Skill = () => {
           </div>
 
         </div>
-        <p style={{ marginTop: "4rem" }}>Cloud & Azure DevOps Services -</p>
+        <p style={{ marginTop: "4rem" }}>Cloud, Data &amp; Platform Services -</p>
         <div className='skill-container'>
           <div className='item item1 t1' data-aos="fade-up" data-aos-duration="1500">
             <img src={bquery}></img>
@@ -106,7 +121,7 @@ const Skill = () => {
           </div>
           <div className='item item3 t1' data-aos="fade-up" data-aos-duration="1500">
             <img src={cfunction}></img>
-            <p>Cloud run functionT</p>
+            <p>Cloud Run &amp; Functions</p>
           </div>
           <div className='item item4' data-aos="fade-up" data-aos-duration="1500">
             <img src={firebase}></img>
@@ -125,7 +140,18 @@ const Skill = () => {
 
 
         </div>
-        <p style={{ marginTop: "4rem" }}>Certificates - </p>
+        <div className="tech-stack-extra" aria-label="Additional GCP and data engineering technologies">
+          <strong>More GCP &amp; pipeline tools</strong>
+          <div className="tech-stack-tags">
+            {additionalTools.map((tool) => (
+              <span key={tool.name}>
+                {tool.icon}
+                {tool.name}
+              </span>
+            ))}
+          </div>
+        </div>
+        <p style={{ marginTop: "4rem" }}>Certifications &amp; Achievements - </p>
         <div className='skill-container'>
           <div className='item item1 t1 citem' data-aos="fade-up" data-aos-duration="1500">
             <a style={{ textAlign: 'center' }}
@@ -134,7 +160,7 @@ const Skill = () => {
               rel="noopener noreferrer"
             >
               <img src="https://images.credly.com/size/680x680/images/08096465-cbfc-4c3e-93e5-93c5aa61f23e/image.png"
-                alt="Google BigQuery" style={{ width: "4rem", height: "auto" }}></img>
+                alt="Google Associate Cloud Engineer certification" style={{ width: "4rem", height: "auto" }} />
               <p>Associate Cloud Engineer</p>
             </a>
           </div>
@@ -145,63 +171,30 @@ const Skill = () => {
               rel="noopener noreferrer"
             >
               <img src="https://images.credly.com/size/680x680/images/ec23e41a-0f32-4a98-9c00-28925621b281/blob"
-                alt="Google" style={{ width: "4rem", height: "auto" }}></img>
+                alt="Google Generative AI Leader certification" style={{ width: "4rem", height: "auto" }} />
               <p>Generative AI Leader</p>
             </a>
           </div>
           <div className='item item1 t1 citem' data-aos="fade-up" data-aos-duration="1500">
             <a style={{ textAlign: 'center' }}
-              href="https://www.credly.com/badges/3febc660-061f-43c1-9f37-254304694083/public_url"
+              href="https://learn.microsoft.com/en-us/credentials/certifications/azure-data-fundamentals/"
               target="_blank"
               rel="noopener noreferrer"
             >
-              <img src="https://images.credly.com/size/680x680/images/772a2b31-1440-46a2-9c3c-96b8c05c5819/blob"
-                alt="" style={{ width: "4rem", height: "auto" }}></img>
-              <p>Reinvention with Agentic AI</p>
+              <img src="https://learn.microsoft.com/en-us/media/learn/certification/badges/microsoft-certified-fundamentals-badge.svg"
+                alt="Microsoft Azure Data Fundamentals certification" style={{ width: "4rem", height: "auto" }} />
+              <p>Azure Data Fundamentals</p>
             </a>
           </div>
           <div className='item item1 t1 citem' data-aos="fade-up" data-aos-duration="1500">
             <a style={{ textAlign: 'center' }}
-              href="https://drive.google.com/file/d/1Nx1hucFFtM7tUyNP7STYrOHE-mylpBVC/view"
+              href="https://leetcode.com/anubhavpatel/"
               target="_blank"
               rel="noopener noreferrer"
             >
-              <img src="https://images.credly.com/size/680x680/images/677e8083-ea54-4b89-8605-84d7120408a4/blob"
-                alt="" style={{ width: "4rem", height: "auto" }}></img>
-              <p>MongoDB SI Association</p>
-            </a>
-          </div>
-          <div className='item item1 t1 citem' data-aos="fade-up" data-aos-duration="1500">
-            <a style={{ textAlign: 'center' }}
-              href="https://drive.google.com/file/d/1Ny6VJ-pb7qDde5rwe7phy15X_Fm1BoZr/view"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <img src={ACN}
-                alt="accenture" style={{ width: "4rem", height: "auto" }}></img>
-              <p>Accenture Graduation Program </p>
-            </a>
-          </div>
-          <div className='item item1 t1 citem' data-aos="fade-up" data-aos-duration="1500">
-            <a style={{ textAlign: 'center' }}
-              href="https://drive.google.com/file/d/117XUiW7nAQl6NwZGLQEqvJ2NVWw2InK_/view"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <img src={vscode}
-                alt="accenture" style={{ width: "4rem", height: "auto" }}></img>
-              <p>WEB MERN Stack</p>
-            </a>
-          </div>
-          <div className='item item1 t1 citem' data-aos="fade-up" data-aos-duration="1500">
-            <a style={{ textAlign: 'center' }}
-              href="https://drive.google.com/file/d/12p8vu7zyMyU14k_J6f4gnUxKtWjMGzt7/view"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <img src="https://developer.android.com/static/images/brand/android-head_3D.svg"
-                alt="accenture" style={{ width: "4rem", height: "auto" }}></img>
-              <p>Android App Developer</p>
+              <img src="https://leetcode.com/static/images/LeetCode_logo_rvs.png"
+                alt="LeetCode profile" style={{ width: "4rem", height: "auto" }} />
+              <p>500+ Coding Questions</p>
             </a>
           </div>
         </div>
