@@ -22,7 +22,21 @@
   transition: color .25s;
 }
 
-.logo h1 { font: inherit; }
+.logo-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  isolation: isolate;
+}
+.logo-link h1 { position: relative; z-index: 2; font: inherit; }
+.snowfall-canvas {
+  position: fixed;
+  z-index: 120;
+  inset: 0;
+  width: 100vw;
+  height: 100vh;
+  pointer-events: none;
+}
 
 .resume {
   grid-column: 3;
@@ -162,4 +176,8 @@
 @media (max-width: 360px) {
   .mobile-header-actions { padding: 0 12px; }
   .mobile-header-actions .social-links-desktop a { width: 28px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowfall-canvas { display: none; }
 }
